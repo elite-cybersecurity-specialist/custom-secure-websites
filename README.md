@@ -31,7 +31,7 @@
 </p>
 
 > [!IMPORTANT]
-> **HARDEN. TEST. VERIFY. IMPROVE.**  
+> **Pentest . Remediate . Harden . Improvise**  
 > Our foundation is **deep hosting-system hardening plus security embedded directly into website source code**. WAF, CDN, DDoS protection and other products are additional layers selected when needed—not substitutes for secure engineering.
 
 **ELITE CYBERSECURITY SPECIALIST (ECS)** engineers and hardens public websites, private websites and web applications for organisations requiring stronger security, privacy and reliability. Our method connects the **operator device, administration route, hosting OS, web server, source code, deployment pipeline and recovery systems** into a coherent security architecture.
@@ -318,7 +318,7 @@ Our work is informed by **CIS Benchmarks, applicable DISA STIG/SRG guidance, OWA
 **LinkedIn — ECS Company:** [Elite Cybersecurity Specialist](https://www.linkedin.com/company/elite-cybersecurity-specialist/)<br>
 **Official ECS Blog:** [ECS Cybersecurity Articles](https://elite-cybersecurity-specialist.blogspot.com)
 
-> **HARDEN. TEST. VERIFY. IMPROVE.**  
+> **Pentest . Remediate . Harden . Improvise**  
 > We secure the hosting foundation, engineer security into the website, protect access and infrastructure, and verify that the defenses work.
 
 ---
