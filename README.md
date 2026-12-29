@@ -11,7 +11,7 @@
 <p align="center">Business Registration: <strong>202403184091 (MA0319303-P)</strong></p>
 
 <p align="center">
-  <a href="https://github.com/elite-cybersecurity-specialist/company-profile/raw/refs/heads/main/pdf/ECS_Company_Profile.pdf">Download Company Profile (PDF)</a>
+  <a href="https://raw.githubusercontent.com/elite-cybersecurity-specialist/company-profile/main/pdf/ECS_Company_Profile_2027.pdf">Download Company Profile (PDF)</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/elite-cybersecurity-specialist/company-profile">View Company Profile</a>
   &nbsp;·&nbsp;
@@ -311,7 +311,7 @@ Our work is informed by **CIS Benchmarks, applicable DISA STIG/SRG guidance, OWA
 **GitHub — Custom Secure Websites:** [Official repository](https://github.com/elite-cybersecurity-specialist/custom-secure-websites)<br>
 **GitHub — Battle-Hardened AI:** [Official repository](https://github.com/elite-cybersecurity-specialist/battle-hardened-ai)<br>
 **GitHub — Other Cybersecurity Projects:** [Elite Cybersecurity Specialist](https://github.com/elite-cybersecurity-specialist)<br>
-**Company Profile:** [Download PDF](https://github.com/elite-cybersecurity-specialist/company-profile/raw/refs/heads/main/pdf/ECS_Company_Profile.pdf)<br>
+**Company Profile:** [Download PDF](https://raw.githubusercontent.com/elite-cybersecurity-specialist/company-profile/main/pdf/ECS_Company_Profile_2027.pdf)<br>
 **TikTok:** [@yuhisern](https://www.tiktok.com/@yuhisern)<br>
 **LinkedIn:** [linkedin.com/in/yuhisern](https://www.linkedin.com/in/yuhisern)<br>
 **X:** [x.com/yuhisern](https://x.com/yuhisern)<br>
